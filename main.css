@@ -1,9 +1,19 @@
 body{
 
 }
+body.dnd{
+ background-color:darkred;
+}
+
+
 div.statustext{
 text-align:center;
 vertical-align: middle;
 
 }
 
+h1{
+
+   font-size:2rem;
+
+}
