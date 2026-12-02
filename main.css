@@ -7,6 +7,9 @@ body.dnd{
 body.sleeping{
     background-color: #000077;
 }
+body.disturb{
+    background-color: green;
+}
 
 div.statustext{
 text-align:center;
