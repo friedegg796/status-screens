@@ -2,9 +2,11 @@ body{
 
 }
 body.dnd{
- background-color: #900000;
+ background-color: #A11111;
 }
-
+body.sleeping{
+    background-color: #000077;
+}
 
 div.statustext{
 text-align:center;
