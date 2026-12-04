@@ -14,7 +14,9 @@ body.disturb{
 div.statustext{
 text-align:center;
 vertical-align: middle;
-
+}
+img{
+    height="500px";
 }
 
 h1{
